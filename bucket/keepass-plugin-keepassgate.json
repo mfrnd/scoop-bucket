@@ -1,0 +1,33 @@
+{
+    "version": "0.1.0",
+    "description": "KeePass plugin serving a narrow, revocable, audited API over mutual TLS, so automation and AI agents can each be given a slice of a database.",
+    "homepage": "https://github.com/mfrnd/KeePassGate",
+    "license": "MIT",
+    "notes": [
+        "Close KeePass before installing or updating, and start it again to load the plugin.",
+        "The client is on PyPI: uv tool install pykeepassgate"
+    ],
+    "depends": "extras/keepass",
+    "url": "https://github.com/mfrnd/KeePassGate/releases/download/v0.1.0/KeePassGate-0.1.0.zip",
+    "hash": "337b74e9d650b4a473af2f9baa884302c05027feed4afb0541dfc77b3ef46371",
+    "installer": {
+        "script": [
+            "$plugins = \"$(appdir keepass $global)\\current\\Plugins\"",
+            "Remove-Item \"$plugins\\KeePassGate\" -Recurse -Force -ErrorAction SilentlyContinue",
+            "Copy-Item \"$dir\\KeePassGate\" $plugins -Recurse -Force"
+        ]
+    },
+    "uninstaller": {
+        "script": "Remove-Item \"$(appdir keepass $global)\\current\\Plugins\\KeePassGate\" -Recurse -Force -ErrorAction SilentlyContinue"
+    },
+    "checkver": {
+        "url": "https://api.github.com/repos/mfrnd/KeePassGate/releases",
+        "regex": "releases/download/v([\\d.]+)/KeePassGate-"
+    },
+    "autoupdate": {
+        "url": "https://github.com/mfrnd/KeePassGate/releases/download/v$version/KeePassGate-$version.zip",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
