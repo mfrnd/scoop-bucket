@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "KeePass plugin serving a narrow, revocable, audited API over mutual TLS, so automation and AI agents can each be given a slice of a database.",
     "homepage": "https://github.com/mfrnd/KeePassGate",
     "license": "MIT",
@@ -8,8 +8,8 @@
         "The client is on PyPI: uv tool install pykeepassgate"
     ],
     "depends": "extras/keepass",
-    "url": "https://github.com/mfrnd/KeePassGate/releases/download/v0.2.0/KeePassGate-0.2.0.zip",
-    "hash": "ea154c8b7309a30aa006c47b1acdfad03491d6fa932b08f92120463f90510072",
+    "url": "https://github.com/mfrnd/KeePassGate/releases/download/v0.3.0/KeePassGate-0.3.0.zip",
+    "hash": "6d6d1783b9a539b88007bd90ec67ee4d6263895b2db55f366deb2cb22e7ea774",
     "installer": {
         "script": [
             "$plugins = \"$(appdir keepass $global)\\current\\Plugins\"",
