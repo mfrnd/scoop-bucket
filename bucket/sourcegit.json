@@ -1,16 +1,16 @@
 {
-    "version": "2026.25.2",
+    "version": "2026.26.1",
     "description": "SourceGit - Git GUI (mfrnd fork with the 'uncommitted changes in history' feature).",
     "homepage": "https://github.com/mfrnd/sourcegit",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mfrnd/sourcegit/releases/download/v2026.25.2/sourcegit_2026.25.2.win-x64.zip",
-            "hash": "88e8fd16e260d6c5b0c25ed70d4556025b76a4ac76a97b1da36d6c6482a3361b"
+            "url": "https://github.com/mfrnd/sourcegit/releases/download/v2026.26.1/sourcegit_2026.26.1.win-x64.zip",
+            "hash": "5320342bfffb3caa53e2920f2621a9adebafbc781db064558eef0ab02a9c9629"
         },
         "arm64": {
-            "url": "https://github.com/mfrnd/sourcegit/releases/download/v2026.25.2/sourcegit_2026.25.2.win-arm64.zip",
-            "hash": "066ff5840a06c72cdd538f4e76174088fb31c7e327df120dd27d09156a243273"
+            "url": "https://github.com/mfrnd/sourcegit/releases/download/v2026.26.1/sourcegit_2026.26.1.win-arm64.zip",
+            "hash": "bab221aaf1ed3df3c04ba2554389794bdf610261256c8277f8b23f16fd52cc97"
         }
     },
     "extract_dir": "SourceGit",
